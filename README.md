@@ -1,7 +1,7 @@
 
-# proAgentX | Autonomous Enterprise Orchestrator
+# ProAgentX | Autonomous Enterprise Orchestrator
 
-**proAgentX** is a high-fidelity enterprise management platform that leverages advanced agentic AI to transform complex corporate problem statements into board-ready operational strategies. Designed for the executive suite, it coordinates a decentralized network of specialized agents to ensure functional alignment, financial viability, and risk mitigation.
+**ProAgentX** is a high-fidelity enterprise management platform that leverages advanced agentic AI to transform complex corporate problem statements into board-ready operational strategies. Designed for the executive suite, it coordinates a decentralized network of specialized agents to ensure functional alignment, financial viability, and risk mitigation.
 
 ![Executive UI](https://img.shields.io/badge/UX-Executive--Grade-indigo)
 ![Gemini 3 Pro](https://img.shields.io/badge/Core-Gemini--3--Pro-blue)
@@ -9,10 +9,10 @@
 
 ---
 
-## 🚀 Vision
+##  Vision
 In modern enterprise environments, functional silos often prevent rapid response to market shifts. proAgentX serves as the "Neural Kernel" of a corporation, where a CEO-level orchestrator autonomously negotiates with functional agents (Sales, Finance, Marketing, etc.) to produce a single, unified source of strategic truth.
 
-## 🛠 Functional Architecture
+##  Functional Architecture
 
 proAgentX simulates a multi-agent ecosystem where each "Node" has a specific domain of expertise:
 
@@ -24,7 +24,7 @@ proAgentX simulates a multi-agent ecosystem where each "Node" has a specific dom
 *   **Support Agent**: Prioritizes churn reduction, CSAT, and support triage efficiency.
 *   **HR Agent**: Aligns talent density and hiring velocity with the strategic goals.
 
-## ✨ Key Features
+##  Key Features
 
 - **Autonomous Strategy Synthesis**: Input a simple problem statement (e.g., "Revenue is down 20% in LatAm") and receive a complete cross-departmental plan.
 - **Formal Executive Memorandum**: One-click generation of professional board-ready reports using the "Chief of Staff" logic layer.
@@ -33,7 +33,7 @@ proAgentX simulates a multi-agent ecosystem where each "Node" has a specific dom
 - **Neural Audit Logs**: Real-time visibility into agent negotiations and system internal monologue.
 - **High-Density Executive UI**: Built with React 19 and Tailwind CSS, featuring a sophisticated slate-and-indigo aesthetic.
 
-## 💻 Tech Stack
+##  Tech Stack
 
 - **AI Engine**: [Google Gemini 3 Pro API](https://ai.google.dev/) via `@google/genai`.
 - **Frontend**: React 19 (Hooks, Concurrent Rendering).
@@ -42,7 +42,7 @@ proAgentX simulates a multi-agent ecosystem where each "Node" has a specific dom
 - **Exporting**: `html2pdf.js` for document serialization.
 - **Type Safety**: TypeScript (Strict operational schemas).
 
-## 🚦 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - A valid **Gemini API Key** from Google AI Studio.
@@ -54,7 +54,7 @@ The application runs as a self-contained ES6 module. Simply host the `index.html
 ### Configuration
 The system expects `process.env.API_KEY` to be configured for access to the Gemini 3 Pro model. 
 
-## 📝 Usage
+##  Usage
 1. **Define the Problem**: Enter a statement in the CEO command bar.
 2. **Orchestrate**: Click "Solve" to trigger the functional agents.
 3. **Inspect**: Review the generated dashboard, including specific departmental plans and KPI projections.
