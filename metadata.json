@@ -1,0 +1,9 @@
+
+{
+  "name": "proAgentX - Autonomous Enterprise Orchestrator",
+  "description": "Professional-grade multi-agent enterprise management platform for high-level corporate strategy execution and cross-functional alignment.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
